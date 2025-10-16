@@ -1,9 +1,6 @@
 import { Link } from "react-router";
-import { useState } from "react";
-import { deleteActivity } from "../api/activities";
-import { useAuth } from "../auth/AuthContext";
 
-export default function ActivityList({ activities, syncActivities }) {
+export default function ActivityList({ activities }) {
   return (
     <ul>
       {activities.map((activity) => (

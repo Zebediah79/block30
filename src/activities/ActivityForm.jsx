@@ -24,7 +24,7 @@ export default function ActivityForm({ syncActivities }) {
 
   return (
     <>
-      <h2>Add a new activity</h2>
+      <h2>Add a new activity.</h2>
       <form action={tryCreateActivity}>
         <label>
           Name
